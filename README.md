@@ -4,23 +4,41 @@
 
 An online code judge that runs submitted code inside locked-down Docker containers.
 
+\## Screenshots
+
+\*Shown with sample data.\*
+
+
+
+!\[Login page](screenshots/login.png)
+
+!\[Problems dashboard](screenshots/home.png)
+
+!\[Profile page](screenshots/profile.png)
+
+!\[Contest page](screenshots/contest.png)
+
 ## Features
-- Python, C, C++ and Java
-- Run with custom input, or submit against hidden test cases
-- Per test case result and run time
-- Timed contests with standings and penalty
-- Leaderboard, profile and submission history
-- Admin panel to add, edit and delete problems and contests
+
+* Python, C, C++ and Java
+* Run with custom input, or submit against hidden test cases
+* Per test case result and run time
+* Timed contests with standings and penalty
+* Leaderboard, profile and submission history
+* Admin panel to add, edit and delete problems and contests
 
 ## Tech stack
+
 Flask, SQLite, Docker, CodeMirror, HTML/CSS/JavaScript
 
 ## Sandbox
+
 Each run uses a fresh container with no network, limited memory, CPU and processes,
 no Linux capabilities, a non-root user and a read-only filesystem (the submission
 folder is writable only while compiling).
 
 ## Setup
+
 Requires Python 3 and Docker (Docker Desktop on Windows).
 
 ```bash
@@ -39,6 +57,8 @@ python app.py admin <username>
 ```
 
 ## Limitations
+
 This project is meant to run locally. Before exposing it to the internet it needs a
 production server with HTTPS, CSRF tokens, rate limiting, a submission queue and a
 separate judge machine.
+
