@@ -1,0 +1,14 @@
+# private data: never upload
+secret.key
+*.db
+*.db-journal
+.env
+
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# local copies and archives
+app.txt
+*.zip
